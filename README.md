@@ -13,7 +13,7 @@ i reverse stuff, dump offsets, and write guides on how to find specific offsets
 ### what i work on
 
 * **[roblox offsets & guides](https://github.com/codexvsberserkerxylo/offsets):** my main focus on this github
-* **lunar:** an fully custom made disassembler with an decompiler, analyzer (and way more features) thats made to be fast, currently still private tho
+* **helios:** an fully custom made disassembler with an decompiler, analyzer (and way more features) thats made to be fast, currently still private tho
 
 ### about me
 
